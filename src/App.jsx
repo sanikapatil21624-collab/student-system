@@ -15,7 +15,7 @@ function App() {
   const[studentList,setStudentList] = useState(students);
 
   const[editStudent,setEditStudent] = useState(null);
-
+  
 
   const[name,setName] = useState("");
   const[age,setAge] = useState("");
@@ -63,6 +63,28 @@ function App() {
 
     alert("Student Update Successfully");
   };
+
+
+  const handleDelete = (id) => {
+  const confirmDelete = window.confirm(
+    "Are you sure you want to delete this student?"
+  );
+
+  if (confirmDelete) {
+    const updatedStudents = studentList.filter(
+      (student) => student.id !== id
+    );
+
+    setStudentList(updatedStudents);
+
+    // Close profile if deleted student was selected
+    if (selectedStudent && selectedStudent.id === id) {
+      setSelectedStudent(null);
+    }
+
+    alert("Student deleted successfully");
+  }
+};
 
   const handleClose = () => {
     setSelectedStudent(null);
@@ -171,7 +193,7 @@ function App() {
                setEditStudent({...editStudent,mob:e.target.value})
              }
              />
-
+             
              <input type="text"  
             placeholder="Student city"
              value={editStudent.city}
@@ -201,7 +223,7 @@ function App() {
 
              <button onClick ={handleUpdateStudent}>Update Student</button>
              <button onClick={() => setEditStudent(null)}>Cancel</button>
-
+             
           </div>
 
         )}
@@ -226,6 +248,7 @@ function App() {
             image={student.image}
             onView={handleView}
             onEdit={handleEdit}
+            onDelete={handleDelete}
           />
         ))}
       </div>
