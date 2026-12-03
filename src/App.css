@@ -104,3 +104,142 @@ input:focus{
   border-radius: 10px;
   
 }
+
+/* =========================
+   MOBILE VIEW
+   ========================= */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  nav {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 10px;
+    text-align: center;
+  }
+
+  /* Paragraph */
+  p {
+    font-size: 16px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  /* Heading */
+  h1 {
+    font-size: 30px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  /* Student container */
+  .student-container {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+  }
+
+  /* Student card */
+  .student-card {
+    width: 90%;
+    max-width: 320px;
+    padding: 18px;
+    margin: 15px auto;
+    box-sizing: border-box;
+  }
+
+  .student-card img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .student-card h3 {
+    font-size: 18px;
+  }
+
+  .student-card p {
+    font-size: 14px;
+  }
+
+  /* Buttons */
+  button {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+
+  /* Input */
+  input {
+    width: 90%;
+    max-width: 350px;
+    height: 42px;
+    font-size: 14px;
+  }
+
+  /* Student form */
+  .student-form {
+    width: 90%;
+    max-width: 350px;
+    padding: 20px;
+    margin: 20px auto;
+    box-sizing: border-box;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE SCREEN
+   ========================= */
+
+@media (max-width: 480px) {
+
+  nav {
+    padding: 12px 10px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .student-card {
+    width: 92%;
+    padding: 15px;
+  }
+
+  .student-card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .student-card h3 {
+    font-size: 17px;
+  }
+
+  .student-card p {
+    font-size: 13px;
+  }
+
+  input {
+    width: 92%;
+    height: 40px;
+  }
+
+  .student-form {
+    width: 92%;
+    padding: 15px;
+  }
+
+  button {
+    width: 90%;
+    font-size: 14px;
+  }
+}
