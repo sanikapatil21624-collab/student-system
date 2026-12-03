@@ -1,0 +1,106 @@
+nav{
+   justify-content:space-evenly;
+  color: #dfc7f1;
+  align-items: center;
+  background-color: rgb(233, 167, 80);
+  display: flex;
+  padding: 15px 40px;
+
+
+}
+
+p{
+  color: rgb(1, 15, 21);
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+h1{
+  color: rgb(62, 4, 64);
+  font-size: 40px;
+  margin-left: 100px;
+}
+
+body{
+  background-color: rgb(174, 222, 246);
+}
+
+
+
+.student-card {
+  background-color: rgb(235, 216, 226);
+  border: 2px solid #f79090;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 25px auto;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.student-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.student-card h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.student-card p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+
+.student-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+}
+
+button{
+  background-color: rgb(111, 111, 154);
+  color: white;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-size: 16px;
+}
+
+button:hover{
+  background-color: #f79090;
+  color: antiquewhite;
+}
+
+
+input{
+  width: 300px;
+  height: 45px;
+  max-width: max-content;
+  padding: 10px 14px;
+  border: 3px solid rgb(56, 7, 98);
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  
+}
+
+input:focus{
+  border-color: rgb(8, 8, 104);
+  background-color: rgb(170, 170, 234);
+  box-shadow: 0 0 0 3px blueviolet(79, 70, 229, 0.15);
+}
+.student-form{
+  background-color: azure;
+  color: black;
+  padding: 25px;
+  margin: 20px auto;
+  width: 350px;
+  border: 1px solid black ;
+  border-radius: 10px;
+  
+}
